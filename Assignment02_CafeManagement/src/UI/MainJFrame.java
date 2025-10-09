@@ -2,6 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  * Implement cafe management UI and wire panels to model layer
+ * Wire navigation in MainJFrame and add demo seed data for quick testing
  */
 package UI;
 
