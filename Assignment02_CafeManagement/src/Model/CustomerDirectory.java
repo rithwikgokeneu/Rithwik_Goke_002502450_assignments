@@ -5,7 +5,7 @@ import java.util.List;
 
 /**
  * Manages the collection of Customer objects.
- * Contains methods for adding, deleting, listing, and searching customers.
+ * Add core cafe models and directories (Customer, Product, Order)
  * @author  rithwikvarma
  */
 public class CustomerDirectory {
